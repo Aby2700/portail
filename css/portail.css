@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:whitesmoke;
+}
+
+
+
+.portail{
+    width: 100%;
+   
+}
+.portail img{
+    width: 100%;
+    height: auto;
+
+}
+.suite{
+    margin-top: 10px;
+    width: 100px;
+    height: 40px;
+    border: 1px solid  rgb(43, 137, 214);       
+    outline: none;
+    color: #b36230;           
+    cursor: pointer;    
+}
+
+.suite:hover{
+    background-color: #b36230; 
+    color: white;
+
+}
+
+.fonct.active {
+    display: flex;
+}
+
+.fonctionalites{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fonct{
+    width: 1000px;
+    height: 300px;
+    display: none; /* Masqué par défaut */
+    margin-top: 20px;
+    border: 1px solid white;
+    background-color: white;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2); 
+    overflow: hidden;             
+}
+
+.image img{
+    padding-right:40px;;
+    width: 400px;
+}
+
+.textfonct{
+    font-size: 15px;
+    text-align: center;
+    padding-top: 15px;
+   
+}
+.boutonsuite{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+     align-items: center;
+}
+
+.textmarronfonct{
+    font-size: 20px;
+    color: #b36230;
+}
+.textbleufonct{
+    color: rgb(43, 137, 214);
+    font-size: 30px;
+    font-weight: bolder;
+    text-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2);  
+
+
+}
+.inf{
+    display: flex;
+    padding: 1Opx;
+}
+.iconinf{
+    font-size: 40px;
+    color: rgb(43, 137, 214);
+    padding-top: 13px;
+    padding-right: 10px;
+}
+
+.infos{
+    width: 1000px;
+    margin-top: 50px;
+    height: 600px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+   
+}
+
+.informations{
+    padding: 30px;
+    width: 95%;
+    border: 1px solid white;
+    background-color: white;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2); 
+}
+
+.infotext{
+    color: rgb(43, 137, 214);
+    font-size: 40px;
+    font-weight: bold;
+    padding-top: 13px;
+    text-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.manqueinfos{
+    background-color:rgb(168, 211, 245) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    height: 40px;
+    
+
+}
+
+
+.private{
+    padding: 30px;
+    width: 250px;
+    height: 200px;
+    margin-bottom: 20px;
+    border: 1px solid white;
+    background-color: white;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2); 
+
+}
+
+.textprivate{
+    color: rgb(43, 137, 214);
+    font-size: 40px;
+    font-weight: bolder;
+    text-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+.textsimple{
+    color: #b36230;
+    font-size: 20px;
+}
+
+.connexion{
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: #b36230;
+    margin-top: 20px;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+    animation: changerCouleur 3s infinite alternate;
+  
+
+}
+@keyframes changerCouleur {
+    0% {
+        background-color: #b36230;
+    }
+    50% {
+        background-color: rgb(7, 58, 61);
+    }
+    100% {
+        background-color: #b36230; 
+    }
+
+  }
+.iconfleche{
+    font-size: 25px;
+    color: white;
+    padding-right: 10px;
+  }
+.connexion a{
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+}
+.guide{
+    padding: 30px;
+    width: 250px;
+    height:250px;
+    border: 1px solid white;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2); 
+    background-color: white;
+    font-size: 18px;
+}
+
+.textguide{
+    color: rgb(43, 137, 214);
+    font-size: 40px;
+    font-weight: bolder;
+    text-shadow: 10px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.useguide{
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    width: 250px;
+    border-radius: 10px;
+    height: 50px;
+    background-color:rgb(219, 151, 25) ;
+}
+.iconpdf{
+    color: white;
+    padding-right: 5px;
+}
+.useguide a,.guideligne a{
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.guideligne{
+    margin-top: 20px;
+    margin-right: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    width: 250px;
+    border-radius: 10px;
+    height: 50px;
+    background-color:rgb(219, 151, 25) ;
+}
+
+iframe{
+    width: 1000px;
+    margin-top: 40px;
+    height: 500px;
+   
+}
+
+.pied{
+    border-top: 1px solid rgb(216, 209, 209);
+    width: 100% ;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(219, 151, 25);
+    font-size: 18px;
+    font-weight: bold;
+}
+
